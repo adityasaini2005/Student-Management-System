@@ -1,5 +1,6 @@
 // Handles CRUD operations
 //this is service code
+//service
 package service;
 
 import model.Student;
