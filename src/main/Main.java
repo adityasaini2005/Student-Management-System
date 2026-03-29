@@ -1,4 +1,5 @@
 // Main menu-driven program
+// Handles user input and calls service methods
 package main;
 
 import java.util.Scanner;
