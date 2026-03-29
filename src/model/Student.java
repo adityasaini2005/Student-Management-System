@@ -1,4 +1,5 @@
 // Student class for storing student details
+//this is student model code
 package model;
 
 public class Student {
