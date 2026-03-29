@@ -1,4 +1,5 @@
 // JDBC connection setup
+//this is database connection code
 package util;
 
 import java.sql.Connection;
